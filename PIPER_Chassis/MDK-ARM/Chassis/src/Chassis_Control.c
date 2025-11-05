@@ -12,14 +12,14 @@
 #define LEFT_WHEEL_ID  1
 #define RIGHT_WHEEL_ID 2
 
-#define SPEED_STEP 0.1
+#define SPEED_STEP 0.005
 
 
 Chassis_t Chassis;
 
 void Chassis_SpeedRec_Joy(joystick_t* joystick_data)
 {
-    #define SPEED_FACTOR 0.1f
+    #define SPEED_FACTOR 0.025f
     float mapping_v = (joystick_data->axes_lx - 127);  // -127 ~ 127
     float mapping_w = (joystick_data->axes_ry - 127);  // -127 ~ 127
 
