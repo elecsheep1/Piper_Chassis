@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "arm_math.h": "c",
+        "timer_bsp.h": "c",
+        "chassis_control.h": "c",
+        "master_joyconfig.h": "c"
+    }
+}
