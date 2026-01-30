@@ -1,0 +1,14 @@
+[0.007s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32
+[0.052s] [35m[1mConsolidate compiler generated dependencies of target serial[0m
+[0.071s] [ 66%] Built target serial
+[0.084s] [35m[1mConsolidate compiler generated dependencies of target joy_processor[0m
+[0.102s] [ 83%] [32mBuilding CXX object CMakeFiles/joy_processor.dir/src/joy_processor.cpp.o[0m
+[1.149s] [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:[m[K In member function ‘[01m[Kvoid JoyProcessor::send_joystick_data_via_serial()[m[K’:
+[1.149s] [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:129:37:[m[K [01;31m[Kerror: [m[K‘[01m[Ksend_data[m[K’ was not declared in this scope; did you mean ‘[01m[Krandom_data[m[K’?
+[1.149s]   129 |     int result = uart_->WriteBuffer([01;31m[Ksend_data[m[K);
+[1.149s]       |                                     [01;31m[K^~~~~~~~~[m[K
+[1.149s]       |                                     [32m[Krandom_data[m[K
+[2.215s] gmake[2]: *** [CMakeFiles/joy_processor.dir/build.make:76：CMakeFiles/joy_processor.dir/src/joy_processor.cpp.o] 错误 1
+[2.215s] gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/joy_processor.dir/all] 错误 2
+[2.215s] gmake: *** [Makefile:146：all] 错误 2
+[2.217s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32

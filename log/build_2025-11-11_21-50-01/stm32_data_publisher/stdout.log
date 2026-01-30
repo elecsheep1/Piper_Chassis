@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target serial[0m
+[ 66%] Built target serial
+[35m[1mConsolidate compiler generated dependencies of target data_publisher[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o[0m

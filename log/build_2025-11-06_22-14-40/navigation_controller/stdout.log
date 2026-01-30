@@ -1,0 +1,26 @@
+[ 66%] Built target serial
+[35m[1mConsolidate compiler generated dependencies of target nav_controller[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o[0m
+[100%] [32m[1mLinking CXX executable nav_controller[0m
+[100%] Built target nav_controller
+-- Install configuration: ""
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/lib/navigation_controller/nav_controller
+-- Set runtime path of "/home/esheep/project/PiperChassis_ws/install/navigation_controller/lib/navigation_controller/nav_controller" to ""
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller/navigation_controller
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller/navigation_controller/nav_controller.hpp
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/package_run_dependencies/navigation_controller
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/parent_prefix_path/navigation_controller
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.sh
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/path.sh
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/path.dsv
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.bash
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.sh
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.zsh
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.dsv
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/package.dsv
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/packages/navigation_controller
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig.cmake
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig-version.cmake
+-- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/package.xml

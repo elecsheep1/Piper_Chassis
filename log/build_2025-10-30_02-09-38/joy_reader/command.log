@@ -1,0 +1,2 @@
+Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/esheep/project/PiperChassis_ws/src/joy_reader -DCMAKE_INSTALL_PREFIX=/home/esheep/project/PiperChassis_ws/install/joy_reader
+Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/esheep/project/PiperChassis_ws/src/joy_reader -DCMAKE_INSTALL_PREFIX=/home/esheep/project/PiperChassis_ws/install/joy_reader

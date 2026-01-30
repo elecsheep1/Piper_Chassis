@@ -1,0 +1,5 @@
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavController::cmdvel_rec_callback(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:78:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KCmd_Vel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   78 | cmdvel_rec_callback([01;35m[Kconst geometry_msgs::msg::Twist::SharedPtr Cmd_Vel[m[K)
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+

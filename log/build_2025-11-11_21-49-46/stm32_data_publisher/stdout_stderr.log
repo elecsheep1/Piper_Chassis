@@ -1,0 +1,259 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found tf2_ros: 0.25.13 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.25.13 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Found Eigen3: TRUE (found version "3.4.0") 
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher
+[ 16%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart.cpp.o[0m
+[ 33%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Queue_T.cpp.o[0m
+[ 50%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o[0m
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Queue_T.cpp:[m[K In member function ‘[01m[Kqueue_data_t Queue_T::value(uint)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Queue_T.cpp:31:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   31 |         if ([01;35m[Kthis->size() < index + 1[m[K)
+      |             [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+      |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+      |                  [01;35m[K^~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  112 |     uint32_t [01;35m[KX[m[K = 0;
+      |              [01;35m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+      |             [01;35m[K^~~~~~~~~~~~~[m[K
+[ 66%] [32m[1mLinking CXX static library libserial.a[0m
+[ 66%] Built target serial
+[ 83%] [32mBuilding CXX object CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o[0m
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:347:9:[m[K [01;31m[Kerror: [m[Kextended character “ is not valid in an identifier
+  347 |         [01;31m[K“[m[Kbase_link”,        // 源坐标系
+      |         [01;31m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:347:9:[m[K [01;31m[Kerror: [m[Kextended character ” is not valid in an identifier
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:59:34:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+   59 |     void joystick_callback(const [01;31m[Ksensor_msgs[m[K::msg::Joy::SharedPtr Joy);
+      |                                  [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:59:50:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+   59 |     void joystick_callback(const sensor_msgs::msg[01;31m[K::[m[KJoy::SharedPtr Joy);
+      |                                                  [01;31m[K^~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:59:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+   59 |     void joystick_callback[34m[K([m[Kconst sensor_msgs::msg[01;31m[K:[m[K[32m[K:[m[KJoy::SharedPtr Joy);
+      |                           [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                                  [32m[K)[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:59:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   59 |     void joystick_callback(const sensor_msgs::[01;31m[Kmsg[m[K::Joy::SharedPtr Joy);
+      |                                               [01;31m[K^~~[m[K
+      |                                                  [32m[K;[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:59:52:[m[K [01;31m[Kerror: [m[K‘[01m[KJoy[m[K’ in namespace ‘[01m[K::[m[K’ does not name a type
+   59 |     void joystick_callback(const sensor_msgs::msg::[01;31m[KJoy[m[K::SharedPtr Joy);
+      |                                                    [01;31m[K^~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:26:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+   63 |     rclcpp::Subscription<[01;31m[Ksensor_msgs[m[K::msg::Joy>::SharedPtr joystick_subscriber_;
+      |                          [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   63 |     rclcpp::Subscription<sensor_msgs::msg::Joy[01;31m[K>[m[K::SharedPtr joystick_subscriber_;
+      |                                               [01;31m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 3 is invalid
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 4 is invalid
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:47:[m[K [01;31m[Kerror: [m[Ktemplate argument 5 is invalid
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:50:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+   63 |     rclcpp::Subscription<sensor_msgs::msg::Joy>::[01;31m[KSharedPtr[m[K joystick_subscriber_;
+      |                                                  [01;31m[K^~~~~~~~~[m[K
+      |                                                           [32m[K;[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:60:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoystick_subscriber_[m[K’ does not name a type
+   63 |     rclcpp::Subscription<sensor_msgs::msg::Joy>::SharedPtr [01;31m[Kjoystick_subscriber_[m[K;
+      |                                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:106:23:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+  106 |     rclcpp::Publisher<[01;31m[Ksensor_msgs[m[K::msg::Imu>::SharedPtr imu_publisher_;
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:106:44:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+  106 |     rclcpp::Publisher<sensor_msgs::msg::Imu[01;31m[K>[m[K::SharedPtr imu_publisher_;
+      |                                            [01;31m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:106:47:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K;[m[K’ at end of member declaration
+  106 |     rclcpp::Publisher<sensor_msgs::msg::Imu>::[01;31m[KSharedPtr[m[K imu_publisher_;
+      |                                               [01;31m[K^~~~~~~~~[m[K
+      |                                                        [32m[K;[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:106:47:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kint DataPublisher::SharedPtr[m[K’
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:63:50:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Kint DataPublisher::SharedPtr[m[K’
+   63 |     rclcpp::Subscription<sensor_msgs::msg::Joy>::[01;36m[KSharedPtr[m[K joystick_subscriber_;
+      |                                                  [01;36m[K^~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:106:57:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_publisher_[m[K’ does not name a type; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+  106 |     rclcpp::Publisher<sensor_msgs::msg::Imu>::SharedPtr [01;31m[Kimu_publisher_[m[K;
+      |                                                         [01;31m[K^~~~~~~~~~~~~~[m[K
+      |                                                         [32m[Krmw_publisher_t[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In constructor ‘[01m[KDataPublisher::DataPublisher(std::string)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:14:82:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K,[m[K’ token
+   14 | blisher(std::string name) : Node(name),base2odom_tf_data_{},[01;31m[K,[m[Kjoystick_data_{},serial_initialized_(false)
+      |                                                             [01;31m[K^[m[K
+
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:95:16:[m[K [01;35m[Kwarning: [m[K‘[01m[KDataPublisher::base2odom_tf_data_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   95 |     PoseData_t [01;35m[Kbase2odom_tf_data_[m[K;
+      |                [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:65:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KDataPublisher::JoystickData_t DataPublisher::joystick_data_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   65 |     JoystickData_t [01;35m[Kjoystick_data_[m[K;
+      |                    [01;35m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:14:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+   14 | [01;35m[KDataPublisher[m[K::DataPublisher(std::string name) : Node(name),base2odom_tf_data_{},,joystick_data_{},serial_initialized_(false)
+      | [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:50:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kjoystick_subscriber_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_subscribers[m[K’?
+   50 |   [01;31m[Kjoystick_subscriber_[m[K = this->create_subscription<sensor_msgs::msg::Joy>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~~~[m[K
+      |   [32m[Kcount_subscribers[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:50:52:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ was not declared in this scope
+   50 |   joystick_subscriber_ = this->create_subscription<[01;31m[Ksensor_msgs[m[K::msg::Joy>(
+      |                                                    [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:50:32:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   50 |   joystick_subscriber_ = this->[01;31m[Kcreate_subscription<sensor_msgs::msg::Joy>[m[K(
+      |                                [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:50:74:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDataPublisher::create_subscription<<expression error> >(const char [5], int, std::_Bind_helper<false, void (DataPublisher::*)(...), DataPublisher*, const std::_Placeholder<1>&>::type)[m[K’
+   50 | oystick_subscriber_ = [01;31m[Kthis->create_subscription<sensor_msgs::msg::Joy>([m[K
+      |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   51 | [01;31m[K "/joy",[m[K
+      |  [01;31m[K~~~~~~~[m[K                                                               
+
+   52 | [01;31m[K 1,[m[K
+      |  [01;31m[K~~[m[K                                                                    
+
+   53 | [01;31m[K std::bind(&DataPublisher::joystick_callback,this,std::placeholders::_1)[m[K
+      |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   54 | ;
+      |                                                                        
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+  219 |   [01;36m[Kcreate_subscription[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:219:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:50:74:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   50 | oystick_subscriber_ = [01;31m[Kthis->create_subscription<sensor_msgs::msg::Joy>([m[K
+      |                       [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   51 | [01;31m[K "/joy",[m[K
+      |  [01;31m[K~~~~~~~[m[K                                                               
+
+   52 | [01;31m[K 1,[m[K
+      |  [01;31m[K~~[m[K                                                                    
+
+   53 | [01;31m[K std::bind(&DataPublisher::joystick_callback,this,std::placeholders::_1)[m[K
+      |  [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   54 | ;
+      |                                                                        
+
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:58:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+   58 |   [01;31m[Kimu_publisher_[m[K = this->create_publisher<sensor_msgs::msg::Imu>("imu_data",1);
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+      |   [32m[Krmw_publisher_t[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:58:26:[m[K [01;31m[Kerror: [m[Kparse error in template argument list
+   58 |   imu_publisher_ = this->[01;31m[Kcreate_publisher<sensor_msgs::msg::Imu>[m[K("imu_data",1);
+      |                          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:58:65:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KDataPublisher::create_publisher<sensor_msgs>(const char [9], int)[m[K’
+   58 | u_publisher_ = [01;31m[Kthis->create_publisher<sensor_msgs::msg::Imu>("imu_data",1)[m[K;
+      |                [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~[m[K
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class AllocatorT, class PublisherT> std::shared_ptr<PublisherT> rclcpp::Node::create_publisher(const string&, const rclcpp::QoS&, const rclcpp::PublisherOptionsWithAllocator<AllocatorT>&)[m[K’
+  195 |   [01;36m[Kcreate_publisher[m[K(
+      |   [01;36m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:195:3:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K At global scope:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:188:45:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ does not name a type
+  188 | void DataPublisher::joystick_callback(const [01;31m[Ksensor_msgs[m[K::msg::Joy::SharedPtr joy_msg)
+      |                                             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:188:61:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K::[m[K’ token
+  188 | void DataPublisher::joystick_callback(const sensor_msgs::msg[01;31m[K::[m[KJoy::SharedPtr joy_msg)
+      |                                                             [01;31m[K^~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:188:61:[m[K [01;31m[Kerror: [m[Kexpected ‘[01m[K)[m[K’ before ‘[01m[K::[m[K’ token
+  188 | void DataPublisher::joystick_callback[34m[K([m[Kconst sensor_msgs::msg[01;31m[K:[m[K[32m[K:[m[KJoy::SharedPtr joy_msg)
+      |                                      [34m[K~[m[K                      [01;31m[K^[m[K[32m[K~[m[K
+      |                                                             [32m[K)[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:188:61:[m[K [01;31m[Kerror: [m[Kexpected initializer before ‘[01m[K::[m[K’ token
+  188 | void DataPublisher::joystick_callback(const sensor_msgs::msg[01;31m[K::[m[KJoy::SharedPtr joy_msg)
+      |                                                             [01;31m[K^~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::publish_imu_data(uint8_t*)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:265:5:[m[K [01;31m[Kerror: [m[K‘[01m[Ksensor_msgs[m[K’ has not been declared
+  265 |     [01;31m[Ksensor_msgs[m[K::msg::Imu imu_msg;
+      |     [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:267:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_msg[m[K’ was not declared in this scope
+  267 |     [01;31m[Kimu_msg[m[K.header.stamp = this->now();
+      |     [01;31m[K^~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:292:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_publisher_[m[K’ was not declared in this scope; did you mean ‘[01m[Krmw_publisher_t[m[K’?
+  292 |     [01;31m[Kimu_publisher_[m[K->publish(imu_msg);
+      |     [01;31m[K^~~~~~~~~~~~~~[m[K
+      |     [32m[Krmw_publisher_t[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::tf_timer_callback()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:347:9:[m[K [01;31m[Kerror: [m[K‘[01m[K“base_link”[m[K’ was not declared in this scope
+  347 |         [01;31m[K“base_link”[m[K,        // 源坐标系
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:357:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _translation_type = struct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kqx[m[K’; did you mean ‘[01m[Kx[m[K’?
+  357 |     base2odom_tf_data_.q.x = transform.transform.translation.[01;31m[Kqx[m[K;
+      |                                                              [01;31m[K^~[m[K
+      |                                                              [32m[Kx[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:358:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _translation_type = struct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kqy[m[K’; did you mean ‘[01m[Ky[m[K’?
+  358 |     base2odom_tf_data_.q.y = transform.transform.translation.[01;31m[Kqy[m[K;
+      |                                                              [01;31m[K^~[m[K
+      |                                                              [32m[Ky[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:359:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _translation_type = struct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kqz[m[K’; did you mean ‘[01m[Kz[m[K’?
+  359 |     base2odom_tf_data_.q.z = transform.transform.translation.[01;31m[Kqz[m[K;
+      |                                                              [01;31m[K^~[m[K
+      |                                                              [32m[Kz[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:360:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _translation_type = struct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kqw[m[K’
+  360 |     base2odom_tf_data_.q.w = transform.transform.translation.[01;31m[Kqw[m[K;
+      |                                                              [01;31m[K^~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::Send_Pose_data_via_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:389:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kmsmcpy[m[K’ was not declared in this scope; did you mean ‘[01m[Kmemcpy[m[K’?
+  389 |     [01;31m[Kmsmcpy[m[K(send_buffer[2],&pose_send_data.data_uint8,12);
+      |     [01;31m[K^~~~~~[m[K
+      |     [32m[Kmemcpy[m[K
+gmake[2]: *** [CMakeFiles/data_publisher.dir/build.make:76：CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/data_publisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

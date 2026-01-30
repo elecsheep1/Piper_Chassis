@@ -1,0 +1,3 @@
+[ 66%] Built target serial
+[35m[1mConsolidate compiler generated dependencies of target nav_controller[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o[0m

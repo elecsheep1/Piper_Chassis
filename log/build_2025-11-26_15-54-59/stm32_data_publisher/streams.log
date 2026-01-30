@@ -1,0 +1,30 @@
+[0.007s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher -- -j32 -l32
+[0.039s] [35m[1mConsolidate compiler generated dependencies of target serial[0m
+[0.047s] [ 66%] Built target serial
+[0.055s] [35m[1mConsolidate compiler generated dependencies of target data_publisher[0m
+[0.066s] [100%] Built target data_publisher
+[0.072s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher -- -j32 -l32
+[0.079s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher
+[0.083s] -- Install configuration: ""
+[0.084s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/lib/stm32_data_publisher/data_publisher
+[0.088s] -- Set runtime path of "/home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/lib/stm32_data_publisher/data_publisher" to ""
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/include/stm32_data_publisher
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/include/stm32_data_publisher/stm32_data_publisher
+[0.088s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/include/stm32_data_publisher/stm32_data_publisher/data_publisher.hpp
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/ament_index/resource_index/package_run_dependencies/stm32_data_publisher
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/ament_index/resource_index/parent_prefix_path/stm32_data_publisher
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/environment/ament_prefix_path.sh
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/environment/ament_prefix_path.dsv
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/environment/path.sh
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/environment/path.dsv
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/local_setup.bash
+[0.088s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/local_setup.sh
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/local_setup.zsh
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/local_setup.dsv
+[0.089s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/package.dsv
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/ament_index/resource_index/packages/stm32_data_publisher
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/cmake/stm32_data_publisherConfig.cmake
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/cmake/stm32_data_publisherConfig-version.cmake
+[0.089s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/stm32_data_publisher/share/stm32_data_publisher/package.xml
+[0.090s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher

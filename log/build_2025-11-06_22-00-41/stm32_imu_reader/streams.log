@@ -1,0 +1,14 @@
+[0.008s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32
+[0.042s] [35m[1mConsolidate compiler generated dependencies of target serial[0m
+[0.052s] [ 66%] Built target serial
+[0.061s] [35m[1mConsolidate compiler generated dependencies of target imu_data_publisher[0m
+[0.072s] [ 83%] [32mBuilding CXX object CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o[0m
+[1.107s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:[m[K In constructor ‘[01m[KIMUDataPublisher::IMUDataPublisher(std::string)[m[K’:
+[1.107s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:20:36:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_ms_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_ms[m[K’?
+[1.107s]    20 |     this->get_parameter("timer_ms",[01;31m[Ktimer_ms_[m[K);
+[1.107s]       |                                    [01;31m[K^~~~~~~~~[m[K
+[1.107s]       |                                    [32m[Ktimer_ms[m[K
+[1.473s] gmake[2]: *** [CMakeFiles/imu_data_publisher.dir/build.make:76：CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o] 错误 1
+[1.473s] gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/imu_data_publisher.dir/all] 错误 2
+[1.474s] gmake: *** [Makefile:146：all] 错误 2
+[1.475s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32

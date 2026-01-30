@@ -1,0 +1,5 @@
+[ 66%] Built target serial
+[35m[1mConsolidate compiler generated dependencies of target joy_processor[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/joy_processor.dir/src/joy_processor.cpp.o[0m
+[100%] [32m[1mLinking CXX executable joy_processor[0m
+[100%] Built target joy_processor

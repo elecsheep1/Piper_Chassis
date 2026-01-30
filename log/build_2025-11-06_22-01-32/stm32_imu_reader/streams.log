@@ -1,0 +1,6 @@
+[0.006s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32
+[0.047s] [ 66%] Built target serial
+[0.056s] [35m[1mConsolidate compiler generated dependencies of target imu_data_publisher[0m
+[0.069s] [ 83%] [32mBuilding CXX object CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o[0m
+[2.107s] [100%] [32m[1mLinking CXX executable imu_data_publisher[0m
+[2.210s] [100%] Built target imu_data_publisher

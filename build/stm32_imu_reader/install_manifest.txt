@@ -1,0 +1,17 @@
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/lib/stm32_imu_reader/imu_data_publisher
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/include/stm32_imu_reader/stm32_imu_reader/imu_data_publisher.hpp
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/package_run_dependencies/stm32_imu_reader
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/parent_prefix_path/stm32_imu_reader
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/ament_prefix_path.sh
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/ament_prefix_path.dsv
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/path.sh
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/path.dsv
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.bash
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.sh
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.zsh
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.dsv
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/package.dsv
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/packages/stm32_imu_reader
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/cmake/stm32_imu_readerConfig.cmake
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/cmake/stm32_imu_readerConfig-version.cmake
+/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/package.xml

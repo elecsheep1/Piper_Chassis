@@ -1,0 +1,35 @@
+[0.007s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/navigation_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/navigation_controller -- -j32 -l32
+[0.051s] [ 66%] Built target serial
+[0.063s] [35m[1mConsolidate compiler generated dependencies of target nav_controller[0m
+[0.078s] [ 83%] [32mBuilding CXX object CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o[0m
+[1.150s] [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavController::cmdvel_rec_callback(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[1.150s] [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:78:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KCmd_Vel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.150s]    78 | cmdvel_rec_callback([01;35m[Kconst geometry_msgs::msg::Twist::SharedPtr Cmd_Vel[m[K)
+[1.150s]       |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+[1.150s] 
+[4.792s] [100%] [32m[1mLinking CXX executable nav_controller[0m
+[5.063s] [100%] Built target nav_controller
+[5.072s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/navigation_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/navigation_controller -- -j32 -l32
+[5.073s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/navigation_controller': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/navigation_controller
+[5.080s] -- Install configuration: ""
+[5.080s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/lib/navigation_controller/nav_controller
+[5.085s] -- Set runtime path of "/home/esheep/project/PiperChassis_ws/install/navigation_controller/lib/navigation_controller/nav_controller" to ""
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller/navigation_controller
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/include/navigation_controller/navigation_controller/nav_controller.hpp
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/package_run_dependencies/navigation_controller
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/parent_prefix_path/navigation_controller
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.sh
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.dsv
+[5.085s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/path.sh
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/environment/path.dsv
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.bash
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.sh
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.zsh
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/local_setup.dsv
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/package.dsv
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/ament_index/resource_index/packages/navigation_controller
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig.cmake
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig-version.cmake
+[5.086s] -- Installing: /home/esheep/project/PiperChassis_ws/install/navigation_controller/share/navigation_controller/package.xml
+[5.087s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/navigation_controller' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/navigation_controller

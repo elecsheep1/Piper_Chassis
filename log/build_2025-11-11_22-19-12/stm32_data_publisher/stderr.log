@@ -1,0 +1,8 @@
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::publish_Speedometer_data(uint8_t*)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:356:55:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  356 | void DataPublisher::publish_Speedometer_data([01;35m[Kuint8_t* data[m[K)
+      |                                              [01;35m[K~~~~~~~~~^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::Send_Speed_data_via_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:431:13:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Ksend_buffer[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  431 |     uint8_t [01;35m[Ksend_buffer[m[K[8] = {0};
+      |             [01;35m[K^~~~~~~~~~~[m[K

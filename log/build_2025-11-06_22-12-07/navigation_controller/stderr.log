@@ -1,0 +1,39 @@
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavController::setup_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:50:32:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+   50 |         int init_result = uart_[01;31m[K->[m[KInitSerialPort(serial_port_);
+      |                                [01;31m[K^~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:11:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   11 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavController::cmdvel_rec_callback(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:77:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KCmd_Vel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   77 | cmdvel_rec_callback([01;35m[Kconst geometry_msgs::msg::Twist::SharedPtr Cmd_Vel[m[K)
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Ktypename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = Uart; _Args = {}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<Uart>][m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:48:39:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:962:30:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+  962 |     { return unique_ptr<_Tp>([01;31m[Knew _Tp(std::forward<_Args>(__args)...)[m[K); }
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:11:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   11 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Kvoid std::default_delete<_Tp>::operator()(_Tp*) const [with _Tp = Uart][m[K’:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:361:17:[m[K   required from ‘[01m[Kstd::unique_ptr<_Tp, _Dp>::~unique_ptr() [with _Tp = Uart; _Dp = std::default_delete<Uart>][m[K’
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:9:28:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:83:23:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KUart[m[K’
+   83 |         static_assert([01;31m[Ksizeof(_Tp)[m[K>0,
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/nav_controller.dir/build.make:76：CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/nav_controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

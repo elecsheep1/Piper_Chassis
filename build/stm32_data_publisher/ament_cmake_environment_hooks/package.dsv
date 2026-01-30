@@ -1,0 +1,4 @@
+source;share/stm32_data_publisher/local_setup.bash
+source;share/stm32_data_publisher/local_setup.dsv
+source;share/stm32_data_publisher/local_setup.sh
+source;share/stm32_data_publisher/local_setup.zsh

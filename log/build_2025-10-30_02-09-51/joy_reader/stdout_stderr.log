@@ -1,0 +1,90 @@
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/esheep/project/PiperChassis_ws/build/joy_reader
+[ 16%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart.cpp.o[0m
+[ 33%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Queue_T.cpp.o[0m
+[ 50%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o[0m
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Queue_T.cpp:[m[K In member function ‘[01m[Kqueue_data_t Queue_T::value(uint)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Queue_T.cpp:31:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   31 |         if ([01;35m[Kthis->size() < index + 1[m[K)
+      |             [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+      |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+      |                  [01;35m[K^~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  112 |     uint32_t [01;35m[KX[m[K = 0;
+      |              [01;35m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+      |             [01;35m[K^~~~~~~~~~~~~[m[K
+[ 66%] [32m[1mLinking CXX static library libserial.a[0m
+[ 66%] Built target serial
+[ 83%] [32mBuilding CXX object CMakeFiles/joy_processor.dir/src/joy_processor.cpp.o[0m
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:[m[K In member function ‘[01m[Kvoid JoyProcessor::setup_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:42:32:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+   42 |         int init_result = uart_[01;31m[K->[m[KInitSerialPort(serial_port_);
+      |                                [01;31m[K^~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:3[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/include/joy_reader/joy_processor.hpp:10:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   10 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:[m[K In member function ‘[01m[Kvoid JoyProcessor::send_joystick_data_via_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:98:10:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+   98 |     uart_[01;31m[K->[m[KClearWriteBuff();
+      |          [01;31m[K^~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:3[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/include/joy_reader/joy_processor.hpp:10:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   10 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:128:23:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+  128 |     int result = uart_[01;31m[K->[m[KWriteBuffer(send_data);
+      |                       [01;31m[K^~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:3[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/include/joy_reader/joy_processor.hpp:10:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   10 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:128:37:[m[K [01;31m[Kerror: [m[K‘[01m[Ksend_data[m[K’ was not declared in this scope; did you mean ‘[01m[Krandom_data[m[K’?
+  128 |     int result = uart_->WriteBuffer([01;31m[Ksend_data[m[K);
+      |                                     [01;31m[K^~~~~~~~~[m[K
+      |                                     [32m[Krandom_data[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Ktypename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = Uart; _Args = {}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<Uart>][m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:40:39:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:962:30:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+  962 |     { return unique_ptr<_Tp>([01;31m[Knew _Tp(std::forward<_Args>(__args)...)[m[K); }
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:3[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/include/joy_reader/joy_processor.hpp:10:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   10 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Kvoid std::default_delete<_Tp>::operator()(_Tp*) const [with _Tp = Uart][m[K’:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:361:17:[m[K   required from ‘[01m[Kstd::unique_ptr<_Tp, _Dp>::~unique_ptr() [with _Tp = Uart; _Dp = std::default_delete<Uart>][m[K’
+[01m[K/home/esheep/project/PiperChassis_ws/src/joy_reader/src/joy_processor.cpp:6:102:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:83:23:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KUart[m[K’
+   83 |         static_assert([01;31m[Ksizeof(_Tp)[m[K>0,
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/joy_processor.dir/build.make:76：CMakeFiles/joy_processor.dir/src/joy_processor.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/joy_processor.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

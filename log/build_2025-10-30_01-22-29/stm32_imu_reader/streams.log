@@ -1,0 +1,92 @@
+[0.005s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/esheep/project/PiperChassis_ws/src/stm32_imu_reader -DCMAKE_INSTALL_PREFIX=/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader
+[0.060s] -- The C compiler identification is GNU 11.4.0
+[0.119s] -- The CXX compiler identification is GNU 11.4.0
+[0.126s] -- Detecting C compiler ABI info
+[0.213s] -- Detecting C compiler ABI info - done
+[0.222s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.222s] -- Detecting C compile features
+[0.223s] -- Detecting C compile features - done
+[0.227s] -- Detecting CXX compiler ABI info
+[0.316s] -- Detecting CXX compiler ABI info - done
+[0.323s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.324s] -- Detecting CXX compile features
+[0.324s] -- Detecting CXX compile features - done
+[0.326s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.452s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.500s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.520s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.522s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.526s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.531s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.538s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.557s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.558s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.628s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.652s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.692s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.697s] -- Looking for pthread.h
+[0.788s] -- Looking for pthread.h - found
+[0.788s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[0.874s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[0.875s] -- Found Threads: TRUE  
+[0.900s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.948s] -- Configuring done
+[0.953s] -- Generating done
+[0.955s] -- Build files have been written to: /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader
+[0.960s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/esheep/project/PiperChassis_ws/src/stm32_imu_reader -DCMAKE_INSTALL_PREFIX=/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader
+[0.962s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32
+[1.030s] [ 16%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Queue_T.cpp.o[0m
+[1.030s] [ 33%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart.cpp.o[0m
+[1.031s] [ 50%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o[0m
+[1.124s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Queue_T.cpp:[m[K In member function ‘[01m[Kqueue_data_t Queue_T::value(uint)[m[K’:
+[1.124s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Queue_T.cpp:31:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[1.124s]    31 |         if ([01;35m[Kthis->size() < index + 1[m[K)
+[1.124s]       |             [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[1.136s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[1.136s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[1.137s]   158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+[1.137s]       |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[1.193s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[1.193s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[1.193s]   144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+[1.193s]       |                  [01;35m[K^~~~~[m[K
+[1.193s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[1.193s]   112 |     uint32_t [01;35m[KX[m[K = 0;
+[1.193s]       |              [01;35m[K^[m[K
+[1.194s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[1.194s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[1.194s]   210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+[1.194s]       |             [01;35m[K^~~~~~~~~~~~~[m[K
+[1.273s] [ 66%] [32m[1mLinking CXX static library libserial.a[0m
+[1.313s] [ 66%] Built target serial
+[1.335s] [ 83%] [32mBuilding CXX object CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o[0m
+[2.371s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:[m[K In member function ‘[01m[Kvoid IMUDataPublisher::publish_imu_data(uint8_t*)[m[K’:
+[2.371s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:144:50:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[2.371s]   144 | void IMUDataPublisher::publish_imu_data([01;35m[Kuint8_t* data[m[K)
+[2.371s]       |                                         [01;35m[K~~~~~~~~~^~~~[m[K
+[3.301s] [100%] [32m[1mLinking CXX executable imu_data_publisher[0m
+[3.406s] [100%] Built target imu_data_publisher
+[3.416s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32
+[3.428s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader
+[3.437s] -- Install configuration: ""
+[3.437s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/lib/stm32_imu_reader/imu_data_publisher
+[3.438s] -- Set runtime path of "/home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/lib/stm32_imu_reader/imu_data_publisher" to ""
+[3.438s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/include/stm32_imu_reader
+[3.438s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/include/stm32_imu_reader/stm32_imu_reader
+[3.438s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/include/stm32_imu_reader/stm32_imu_reader/imu_data_publisher.hpp
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/package_run_dependencies/stm32_imu_reader
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/parent_prefix_path/stm32_imu_reader
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/ament_prefix_path.sh
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/ament_prefix_path.dsv
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/path.sh
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/environment/path.dsv
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.bash
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.sh
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.zsh
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/local_setup.dsv
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/package.dsv
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/ament_index/resource_index/packages/stm32_imu_reader
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/cmake/stm32_imu_readerConfig.cmake
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/cmake/stm32_imu_readerConfig-version.cmake
+[3.439s] -- Installing: /home/esheep/project/PiperChassis_ws/install/stm32_imu_reader/share/stm32_imu_reader/package.xml
+[3.441s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader

@@ -1,0 +1,29 @@
+[0.009s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher -- -j32 -l32
+[0.087s] [ 16%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o[0m
+[0.089s] [ 33%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Queue_T.cpp.o[0m
+[0.089s] [ 50%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart.cpp.o[0m
+[0.208s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Queue_T.cpp:[m[K In member function ‘[01m[Kqueue_data_t Queue_T::value(uint)[m[K’:
+[0.208s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Queue_T.cpp:31:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[0.208s]    31 |         if ([01;35m[Kthis->size() < index + 1[m[K)
+[0.208s]       |             [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[0.222s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[0.222s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+[0.222s]   158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+[0.222s]       |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[0.270s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[0.270s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[0.270s]   144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+[0.270s]       |                  [01;35m[K^~~~~[m[K
+[0.270s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[0.270s]   112 |     uint32_t [01;35m[KX[m[K = 0;
+[0.270s]       |              [01;35m[K^[m[K
+[0.271s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[0.272s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+[0.272s]   210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+[0.272s]       |             [01;35m[K^~~~~~~~~~~~~[m[K
+[0.354s] [ 66%] [32m[1mLinking CXX static library libserial.a[0m
+[0.384s] [ 66%] Built target serial
+[0.398s] [35m[1mConsolidate compiler generated dependencies of target data_publisher[0m
+[0.431s] [ 83%] [32mBuilding CXX object CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o[0m
+[7.196s] [100%] [32m[1mLinking CXX executable data_publisher[0m
+[7.588s] [100%] Built target data_publisher

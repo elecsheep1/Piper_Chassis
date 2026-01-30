@@ -1,0 +1,1 @@
+Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32

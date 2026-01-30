@@ -1,0 +1,50 @@
+[0.005s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher -- -j32 -l32
+[0.089s] [ 66%] Built target serial
+[0.107s] [35m[1mConsolidate compiler generated dependencies of target data_publisher[0m
+[0.128s] [ 83%] [32mBuilding CXX object CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o[0m
+[1.366s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In constructor ‘[01m[KDataPublisher::DataPublisher(std::string)[m[K’:
+[1.367s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:22:82:[m[K [01;31m[Kerror: [m[Kexpected identifier before ‘[01m[K,[m[K’ token
+[1.367s]    22 | blisher(std::string name) : Node(name),base2odom_tf_data_{},[01;31m[K,[m[Kjoystick_data_{},serial_initialized_(false)
+[1.367s]       |                                                             [01;31m[K^[m[K
+[1.367s] 
+[1.367s] In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[1.367s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:101:16:[m[K [01;35m[Kwarning: [m[K‘[01m[KDataPublisher::base2odom_tf_data_[m[K’ will be initialized after [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[1.367s]   101 |     PoseData_t [01;35m[Kbase2odom_tf_data_[m[K;
+[1.367s]       |                [01;35m[K^~~~~~~~~~~~~~~~~~[m[K
+[1.367s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:71:20:[m[K [01;35m[Kwarning: [m[K  ‘[01m[KDataPublisher::JoystickData_t DataPublisher::joystick_data_[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[1.367s]    71 |     JoystickData_t [01;35m[Kjoystick_data_[m[K;
+[1.367s]       |                    [01;35m[K^~~~~~~~~~~~~~[m[K
+[1.367s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:22:1:[m[K [01;35m[Kwarning: [m[K  when initialized here [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreorder-Wreorder]8;;[m[K]
+[1.367s]    22 | [01;35m[KDataPublisher[m[K::DataPublisher(std::string name) : Node(name),base2odom_tf_data_{},,joystick_data_{},serial_initialized_(false)
+[1.367s]       | [01;35m[K^~~~~~~~~~~~~[m[K
+[1.381s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::tf_timer_callback()[m[K’:
+[1.381s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:368:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing _translation_type = struct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’ {aka ‘[01m[Kstruct geometry_msgs::msg::Vector3_<std::allocator<void> >[m[K’} has no member named ‘[01m[Kw[m[K’
+[1.381s]   368 |     base2odom_tf_data_.q.w = transform.transform.translation.[01;31m[Kw[m[K;
+[1.381s]       |                                                              [01;31m[K^[m[K
+[1.381s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:[m[K In member function ‘[01m[Kvoid DataPublisher::Send_Pose_data_via_serial()[m[K’:
+[1.381s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:397:25:[m[K [01;31m[Kerror: [m[Kinvalid conversion from ‘[01m[Kuint8_t[m[K’ {aka ‘[01m[Kunsigned char[m[K’} to ‘[01m[Kvoid*[m[K’ [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+[1.381s]   397 |     memcpy([01;31m[Ksend_buffer[2][m[K,&pose_send_data.data_uint8,12);
+[1.381s]       |            [01;31m[K~~~~~~~~~~~~~^[m[K
+[1.381s]       |                         [01;31m[K|[m[K
+[1.381s]       |                         [01;31m[Kuint8_t {aka unsigned char}[m[K
+[1.381s] In file included from [01m[K/opt/ros/humble/include/rcutils/rcutils/error_handling.h:34[m[K,
+[1.381s]                  from [01m[K/opt/ros/humble/include/rcutils/rcutils/logging.h:25[m[K,
+[1.381s]                  from [01m[K/opt/ros/humble/include/rmw/rmw/types.h:28[m[K,
+[1.381s]                  from [01m[K/opt/ros/humble/include/rcl/rcl/types.h:20[m[K,
+[1.381s]                  from [01m[K/opt/ros/humble/include/rcl/rcl/log_level.h:22[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rcl/rcl/arguments.h:21[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rcl/rcl/context.h:28[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rcl/rcl/guard_condition.h:26[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:30[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+[1.382s]                  from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+[1.382s]                  from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/include/stm32_data_publisher/data_publisher.hpp:4[m[K,
+[1.382s]                  from [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_data_publisher/src/data_publisher.cpp:1[m[K:
+[1.382s] [01m[K/usr/include/string.h:43:39:[m[K [01;36m[Knote: [m[K  initializing argument 1 of ‘[01m[Kvoid* memcpy(void*, const void*, size_t)[m[K’
+[1.382s]    43 | extern void *memcpy ([01;36m[Kvoid *__restrict __dest[m[K, const void *__restrict __src,
+[1.382s]       |                      [01;36m[K~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[2.571s] gmake[2]: *** [CMakeFiles/data_publisher.dir/build.make:76：CMakeFiles/data_publisher.dir/src/data_publisher.cpp.o] 错误 1
+[2.571s] gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/data_publisher.dir/all] 错误 2
+[2.571s] gmake: *** [Makefile:146：all] 错误 2
+[2.573s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_data_publisher' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_data_publisher -- -j32 -l32

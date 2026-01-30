@@ -1,0 +1,2 @@
+/usr/bin/ar qc libserial.a CMakeFiles/serial.dir/sources/Queue_T.cpp.o CMakeFiles/serial.dir/sources/Uart.cpp.o CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o
+/usr/bin/ranlib libserial.a

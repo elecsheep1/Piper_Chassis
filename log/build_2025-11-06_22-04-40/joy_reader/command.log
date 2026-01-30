@@ -1,0 +1,4 @@
+Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32
+Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32
+Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/joy_reader
+Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/joy_reader

@@ -1,0 +1,23 @@
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+      |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+      |                  [01;35m[K^~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  112 |     uint32_t [01;35m[KX[m[K = 0;
+      |              [01;35m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+      |             [01;35m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:[m[K In constructor ‘[01m[KIMUDataPublisher::IMUDataPublisher(std::string)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:20:36:[m[K [01;31m[Kerror: [m[K‘[01m[Ktimer_ms_[m[K’ was not declared in this scope; did you mean ‘[01m[Ktimer_ms[m[K’?
+   20 |     this->get_parameter("timer_ms",[01;31m[Ktimer_ms_[m[K);
+      |                                    [01;31m[K^~~~~~~~~[m[K
+      |                                    [32m[Ktimer_ms[m[K
+gmake[2]: *** [CMakeFiles/imu_data_publisher.dir/build.make:76：CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/imu_data_publisher.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2

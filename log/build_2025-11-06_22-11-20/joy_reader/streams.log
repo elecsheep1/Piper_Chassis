@@ -1,0 +1,26 @@
+[0.008s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32
+[0.057s] [ 66%] Built target serial
+[0.081s] [100%] Built target joy_processor
+[0.096s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/joy_reader -- -j32 -l32
+[0.097s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/joy_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/joy_reader
+[0.101s] -- Install configuration: ""
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/lib/joy_reader/joy_processor
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/include/joy_reader
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/include/joy_reader/joy_reader
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/include/joy_reader/joy_reader/joy_processor.hpp
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/ament_index/resource_index/package_run_dependencies/joy_reader
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/ament_index/resource_index/parent_prefix_path/joy_reader
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/environment/ament_prefix_path.sh
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/environment/ament_prefix_path.dsv
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/environment/path.sh
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/environment/path.dsv
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/local_setup.bash
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/local_setup.sh
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/local_setup.zsh
+[0.101s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/local_setup.dsv
+[0.102s] -- Installing: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/package.dsv
+[0.102s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/ament_index/resource_index/packages/joy_reader
+[0.102s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/cmake/joy_readerConfig.cmake
+[0.102s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/cmake/joy_readerConfig-version.cmake
+[0.102s] -- Up-to-date: /home/esheep/project/PiperChassis_ws/install/joy_reader/share/joy_reader/package.xml
+[0.111s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/joy_reader' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/esheep/project/PiperChassis_ws/build/joy_reader

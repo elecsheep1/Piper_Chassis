@@ -1,0 +1,29 @@
+[0.010s] Invoking command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32
+[0.057s] -- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.149s] -- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+[0.172s] -- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.173s] -- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.179s] -- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.186s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.195s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.224s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.226s] -- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.297s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.337s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.398s] -- Configuring done
+[0.412s] -- Generating done
+[0.414s] -- Build files have been written to: /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader
+[0.432s] [35m[1mConsolidate compiler generated dependencies of target serial[0m
+[0.443s] [ 66%] Built target serial
+[0.450s] [35m[1mConsolidate compiler generated dependencies of target imu_data_publisher[0m
+[0.461s] [ 83%] [32mBuilding CXX object CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o[0m
+[0.636s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:42:2:[m[K [01;31m[Kerror: [m[Kstray ‘[01m[K#[m[K’ in program
+[0.636s]    42 | }[01;31m[K#[m[Kinclude "sensor_msgs/msg/joy.hpp"
+[0.636s]       |  [01;31m[K^[m[K
+[1.614s] [01m[K/home/esheep/project/PiperChassis_ws/src/stm32_imu_reader/src/imu_data_publisher.cpp:42:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kinclude[m[K’ does not name a type
+[1.614s]    42 | }#[01;31m[Kinclude[m[K "sensor_msgs/msg/joy.hpp"
+[1.614s]       |   [01;31m[K^~~~~~~[m[K
+[2.006s] gmake[2]: *** [CMakeFiles/imu_data_publisher.dir/build.make:76：CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o] 错误 1
+[2.006s] gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/imu_data_publisher.dir/all] 错误 2
+[2.006s] gmake: *** [Makefile:146：all] 错误 2
+[2.008s] Invoked command in '/home/esheep/project/PiperChassis_ws/build/stm32_imu_reader' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/esheep/project/PiperChassis_ws/build/stm32_imu_reader -- -j32 -l32

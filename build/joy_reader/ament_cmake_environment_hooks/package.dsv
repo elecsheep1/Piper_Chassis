@@ -1,0 +1,4 @@
+source;share/joy_reader/local_setup.bash
+source;share/joy_reader/local_setup.dsv
+source;share/joy_reader/local_setup.sh
+source;share/joy_reader/local_setup.zsh

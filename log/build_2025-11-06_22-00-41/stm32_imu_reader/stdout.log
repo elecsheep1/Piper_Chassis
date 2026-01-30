@@ -1,0 +1,4 @@
+[35m[1mConsolidate compiler generated dependencies of target serial[0m
+[ 66%] Built target serial
+[35m[1mConsolidate compiler generated dependencies of target imu_data_publisher[0m
+[ 83%] [32mBuilding CXX object CMakeFiles/imu_data_publisher.dir/src/imu_data_publisher.cpp.o[0m

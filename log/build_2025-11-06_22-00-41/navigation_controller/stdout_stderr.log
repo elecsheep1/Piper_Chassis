@@ -1,0 +1,344 @@
+-- Found ament_cmake: 1.3.11 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.12 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.6 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.6 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.6 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.7 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/esheep/project/PiperChassis_ws/build/navigation_controller
+[ 16%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart_Thread.cpp.o[0m
+[ 33%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Queue_T.cpp.o[0m
+[ 50%] [32mBuilding CXX object external/serial/CMakeFiles/serial.dir/sources/Uart.cpp.o[0m
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Queue_T.cpp:[m[K In member function ‘[01m[Kqueue_data_t Queue_T::value(uint)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Queue_T.cpp:31:26:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kuint[m[K’ {aka ‘[01m[Kunsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+   31 |         if ([01;35m[Kthis->size() < index + 1[m[K)
+      |             [01;35m[K~~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart.cpp:[m[K In member function ‘[01m[Kvoid Uart::PushreadBuffToQueue(ssize_t)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart.cpp:158:30:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} and ‘[01m[Kssize_t[m[K’ {aka ‘[01m[Klong int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  158 |         for (size_t i = 0; [01;35m[Ki < read_length[m[K; i++)
+      |                            [01;35m[K~~^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Thread_Write_Uart()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart_Thread.cpp:144:18:[m[K [01;35m[Kwarning: [m[Kstatement has no effect [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+  144 |             for ([01;35m[Kindex[m[K; index < uart_length && !local_writeBuff_queue.empty(); index++)
+      |                  [01;35m[K^~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart_Thread.cpp:112:14:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[KX[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+  112 |     uint32_t [01;35m[KX[m[K = 0;
+      |              [01;35m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart_Thread.cpp:[m[K In member function ‘[01m[Kvoid Uart_Thread::Mission_Send_Vofa_JustFloat(std::vector<float>)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/external/serial/sources/Uart_Thread.cpp:210:13:[m[K [01;35m[Kwarning: [m[KISO C++ forbids variable length array ‘[01m[Kres_writeBuff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wvla-Wvla]8;;[m[K]
+  210 |     uint8_t [01;35m[Kres_writeBuff[m[K[4 * (data_size + 1)] = {0};
+      |             [01;35m[K^~~~~~~~~~~~~[m[K
+[ 66%] [32m[1mLinking CXX static library libserial.a[0m
+[ 66%] Built target serial
+[ 83%] [32mBuilding CXX object CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o[0m
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:16:5:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[KNavController[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+   16 |     [01;31m[KNavController[m[K(std::string name);
+      |     [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:20:5:[m[K [01;31m[Kerror: [m[Kexpected unqualified-id before ‘[01m[K{[m[K’ token
+   20 |     [01;31m[K{[m[K
+      |     [01;31m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:34:5:[m[K [01;31m[Kerror: [m[K‘[01m[KVelocimeter[m[K’ does not name a type; did you mean ‘[01m[KVelocimeter_t[m[K’?
+   34 |     [01;31m[KVelocimeter[m[K velocimeter_;
+      |     [01;31m[K^~~~~~~~~~~[m[K
+      |     [32m[KVelocimeter_t[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:42:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription[m[K’ in namespace ‘[01m[Krclcpp[m[K’ does not name a template type; did you mean ‘[01m[KSubscription[m[K’?
+   42 |     rclcpp::[01;31m[Ksubscription[m[K<sensor_msgs::msg::Imu>::SharedPtr imu_subscriber_;
+      |             [01;31m[K^~~~~~~~~~~~[m[K
+      |             [32m[KSubscription[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:43:13:[m[K [01;31m[Kerror: [m[K‘[01m[Ksubscription[m[K’ in namespace ‘[01m[Krclcpp[m[K’ does not name a template type; did you mean ‘[01m[KSubscription[m[K’?
+   43 |     rclcpp::[01;31m[Ksubscription[m[K<geometry_msgs::msg::Twist>::SharedPtr cmdvel_subscriber_;
+      |             [01;31m[K^~~~~~~~~~~~[m[K
+      |             [32m[KSubscription[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:8:1:[m[K [01;31m[Kerror: [m[KISO C++ forbids declaration of ‘[01m[KNavController[m[K’ with no type [[01;31m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m[K]
+    8 | [01;31m[KNavContriller[m[K::NavController(std::string name) : Node(name),
+      | [01;31m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kint NavContriller::NavController(std::string)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:8:50:[m[K [01;31m[Kerror: [m[Konly constructors take member initializers
+    8 | NavContriller::NavController(std::string name) : [01;31m[KNode[m[K(name),
+      |                                                  [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:26:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kimu_subscriber_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_subscribers[m[K’?
+   26 |   [01;31m[Kimu_subscriber_[m[K = this->create_subscription<sensor_msgs::msg::Imu>(
+      |   [01;31m[K^~~~~~~~~~~~~~~[m[K
+      |   [32m[Kcount_subscribers[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:32:3:[m[K [01;31m[Kerror: [m[K‘[01m[Kcmdvel_subscriber_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcount_subscribers[m[K’?
+   32 |   [01;31m[Kcmdvel_subscriber_[m[K = this->create_subscription<geometry_msgs::msg::twist>(
+      |   [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+      |   [32m[Kcount_subscribers[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:32:70:[m[K [01;31m[Kerror: [m[K‘[01m[Ktwist[m[K’ is not a member of ‘[01m[Kgeometry_msgs::msg[m[K’; did you mean ‘[01m[KTwist[m[K’?
+   32 | vel_subscriber_ = this->create_subscription<geometry_msgs::msg::[01;31m[Ktwist[m[K>(
+      |                                                                 [01;31m[K^~~~~[m[K
+      |                                                                 [32m[KTwist[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:32:76:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KNavContriller::create_subscription<<expression error> >(const char [12], int, std::_Bind_helper<false, void (NavContriller::*)(std::shared_ptr<geometry_msgs::msg::Twist_<std::allocator<void> > >), NavContriller*, const std::_Placeholder<1>&>::type)[m[K’
+   32 | vel_subscriber_ = [01;31m[Kthis->create_subscription<geometry_msgs::msg::twist>([m[K
+      |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   33 | [01;31m[K/CmdVel_sub",[m[K
+      | [01;31m[K~~~~~~~~~~~~~[m[K                                                          
+
+   34 | [01;31m[K,[m[K
+      | [01;31m[K~[m[K                                                                      
+
+   35 | [01;31m[Ktd::bind(&NavContriller::cmdvel_rec_callback,this,std::placeholders::_1)[m[K
+      | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   36 | 
+      |                                                                        
+
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/node.hpp:1321[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:28[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:22[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MessageT, class CallbackT, class AllocatorT, class SubscriptionT, class MessageMemoryStrategyT> std::shared_ptr<ROSMessageT> rclcpp::Node::create_subscription(const string&, const rclcpp::QoS&, CallbackT&&, const rclcpp::SubscriptionOptionsWithAllocator<AllocatorT>&, typename MessageMemoryStrategyT::SharedPtr)[m[K’
+   92 | [01;36m[KNode[m[K::create_subscription(
+      | [01;36m[K^~~~[m[K
+[01m[K/opt/ros/humble/include/rclcpp/rclcpp/node_impl.hpp:92:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:32:76:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   32 | vel_subscriber_ = [01;31m[Kthis->create_subscription<geometry_msgs::msg::twist>([m[K
+      |                   [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+
+   33 | [01;31m[K/CmdVel_sub",[m[K
+      | [01;31m[K~~~~~~~~~~~~~[m[K                                                          
+
+   34 | [01;31m[K,[m[K
+      | [01;31m[K~[m[K                                                                      
+
+   35 | [01;31m[Ktd::bind(&NavContriller::cmdvel_rec_callback,this,std::placeholders::_1)[m[K
+      | [01;31m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+
+   36 | 
+      |                                                                        
+
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:37:1:[m[K [01;35m[Kwarning: [m[Kno return statement in function returning non-void [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wreturn-type-Wreturn-type]8;;[m[K]
+   37 | [01;35m[K}[m[K
+      | [01;35m[K^[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K At global scope:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:45:6:[m[K [01;31m[Kerror: [m[K‘[01m[KJoyProcessor[m[K’ has not been declared
+   45 | void [01;31m[KJoyProcessor[m[K::setup_serial()
+      |      [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In function ‘[01m[Kvoid setup_serial()[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:48:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kuart_[m[K’ was not declared in this scope
+   48 |         [01;31m[Kuart_[m[K = std::make_unique<Uart>();
+      |         [01;31m[K^~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:50:49:[m[K [01;31m[Kerror: [m[K‘[01m[Kserial_port_[m[K’ was not declared in this scope
+   50 |         int init_result = uart_->InitSerialPort([01;31m[Kserial_port_[m[K);
+      |                                                 [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:54:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kserial_initialized_[m[K’ was not declared in this scope
+   54 |             [01;31m[Kserial_initialized_[m[K = true;
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   55 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   55 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   55 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   55 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |             [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   55 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:55:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   55 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Successfully opened and configured serial port(成功打开)");
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:59:13:[m[K [01;31m[Kerror: [m[K‘[01m[Kserial_initialized_[m[K’ was not declared in this scope
+   59 |             [01;31m[Kserial_initialized_[m[K = false;
+      |             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   60 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   60 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   60 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |             [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:13:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   60 |             [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |             [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   60 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |                         [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:60:25:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   60 |             RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Failed to initialize serial port: %s (打开失败)",serial_port_.c_str());
+      |                         [01;31m[K^~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   65 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Exception when opening serial port: %s",e.what());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   65 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Exception when opening serial port: %s",e.what());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   65 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Exception when opening serial port: %s",e.what());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:9:[m[K [01;31m[Kerror: [m[Ktemplate argument 1 is invalid
+   65 |         [01;31m[KRCLCPP_INFO[m[K(this->get_logger(),"Exception when opening serial port: %s",e.what());
+      |         [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/client.hpp:40[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/callback_group.hpp:24[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/any_executable.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategy.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/memory_strategies.hpp:18[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor_options.hpp:20[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executor.hpp:37[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors/multi_threaded_executor.hpp:25[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/executors.hpp:21[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:155[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   65 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Exception when opening serial port: %s",e.what());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:65:21:[m[K [01;31m[Kerror: [m[Kinvalid use of ‘[01m[Kthis[m[K’ in non-member function
+   65 |         RCLCPP_INFO([01;31m[Kthis[m[K->get_logger(),"Exception when opening serial port: %s",e.what());
+      |                     [01;31m[K^~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:66:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kserial_initialized_[m[K’ was not declared in this scope
+   66 |         [01;31m[Kserial_initialized_[m[K = false;
+      |         [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavContriller::imu_rec_callback(sensor_msgs::msg::Imu_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:72:3:[m[K [01;31m[Kerror: [m[K‘[01m[KVelocimeter[m[K’ was not declared in this scope; did you mean ‘[01m[KVelocimeter_t[m[K’?
+   72 |   [01;31m[KVelocimeter[m[K.acce_x = IMU1.linear_acceleration->x;
+      |   [01;31m[K^~~~~~~~~~~[m[K
+      |   [32m[KVelocimeter_t[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:72:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst class std::shared_ptr<sensor_msgs::msg::Imu_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Klinear_acceleration[m[K’
+   72 |   Velocimeter.acce_x = IMU1.[01;31m[Klinear_acceleration[m[K->x;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:73:29:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst class std::shared_ptr<sensor_msgs::msg::Imu_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Klinear_acceleration[m[K’
+   73 |   Velocimeter.acce_y = IMU1.[01;31m[Klinear_acceleration[m[K->y;
+      |                             [01;31m[K^~~~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:74:28:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst SharedPtr[m[K’ {aka ‘[01m[Kconst class std::shared_ptr<sensor_msgs::msg::Imu_<std::allocator<void> > >[m[K’} has no member named ‘[01m[Kangular_velocity[m[K’
+   74 |   Velocimeter.vel_r = IMU1.[01;31m[Kangular_velocity[m[K->z;
+      |                            [01;31m[K^~~~~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:[m[K In member function ‘[01m[Kvoid NavContriller::cmdvel_rec_callback(geometry_msgs::msg::Twist_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:77:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KCmd_Vel[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   77 | cmdvel_rec_callback([01;35m[Kconst geometry_msgs::msg::Twist::SharedPtr Cmd_Vel[m[K)
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~[m[K
+
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Ktypename std::_MakeUniq<_Tp>::__single_object std::make_unique(_Args&& ...) [with _Tp = Uart; _Args = {}; typename std::_MakeUniq<_Tp>::__single_object = std::unique_ptr<Uart>][m[K’:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:48:39:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:962:30:[m[K [01;31m[Kerror: [m[Kinvalid use of incomplete type ‘[01m[Kclass Uart[m[K’
+  962 |     { return unique_ptr<_Tp>([01;31m[Knew _Tp(std::forward<_Args>(__args)...)[m[K); }
+      |                              [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:11:7:[m[K [01;36m[Knote: [m[Kforward declaration of ‘[01m[Kclass Uart[m[K’
+   11 | class [01;36m[KUart[m[K;
+      |       [01;36m[K^~~~[m[K
+In file included from [01m[K/usr/include/c++/11/memory:76[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+/usr/include/c++/11/bits/unique_ptr.h: In instantiation of ‘[01m[Kvoid std::default_delete<_Tp>::operator()(_Tp*) const [with _Tp = Uart][m[K’:
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:361:17:[m[K   required from ‘[01m[Kstd::unique_ptr<_Tp, _Dp>::~unique_ptr() [with _Tp = Uart; _Dp = std::default_delete<Uart>][m[K’
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:39:31:[m[K   required from here
+[01m[K/usr/include/c++/11/bits/unique_ptr.h:83:23:[m[K [01;31m[Kerror: [m[Kinvalid application of ‘[01m[Ksizeof[m[K’ to incomplete type ‘[01m[KUart[m[K’
+   83 |         static_assert([01;31m[Ksizeof(_Tp)[m[K>0,
+      |                       [01;31m[K^~~~~~~~~~~[m[K
+In file included from [01m[K/usr/include/x86_64-linux-gnu/c++/11/bits/c++allocator.h:33[m[K,
+                 from [01m[K/usr/include/c++/11/bits/allocator.h:46[m[K,
+                 from [01m[K/usr/include/c++/11/memory:64[m[K,
+                 from [01m[K/opt/ros/humble/include/rclcpp/rclcpp/rclcpp.hpp:153[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:4[m[K,
+                 from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+/usr/include/c++/11/ext/new_allocator.h: In instantiation of ‘[01m[Kvoid __gnu_cxx::new_allocator<_Tp>::construct(_Up*, _Args&& ...) [with _Up = NavContriller; _Args = {const char (&)[15]}; _Tp = NavContriller][m[K’:
+[01m[K/usr/include/c++/11/bits/alloc_traits.h:516:17:[m[K   required from ‘[01m[Kstatic void std::allocator_traits<std::allocator<_Tp1> >::construct(std::allocator_traits<std::allocator<_Tp1> >::allocator_type&, _Up*, _Args&& ...) [with _Up = NavContriller; _Args = {const char (&)[15]}; _Tp = NavContriller; std::allocator_traits<std::allocator<_Tp1> >::allocator_type = std::allocator<NavContriller>][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:519:39:[m[K   required from ‘[01m[Kstd::_Sp_counted_ptr_inplace<_Tp, _Alloc, _Lp>::_Sp_counted_ptr_inplace(_Alloc, _Args&& ...) [with _Args = {const char (&)[15]}; _Tp = NavContriller; _Alloc = std::allocator<NavContriller>; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:650:16:[m[K   required from ‘[01m[Kstd::__shared_count<_Lp>::__shared_count(_Tp*&, std::_Sp_alloc_shared_tag<_Alloc>, _Args&& ...) [with _Tp = NavContriller; _Alloc = std::allocator<NavContriller>; _Args = {const char (&)[15]}; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr_base.h:1342:14:[m[K   required from ‘[01m[Kstd::__shared_ptr<_Tp, _Lp>::__shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<NavContriller>; _Args = {const char (&)[15]}; _Tp = NavContriller; __gnu_cxx::_Lock_policy _Lp = __gnu_cxx::_S_atomic][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:409:59:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp>::shared_ptr(std::_Sp_alloc_shared_tag<_Tp>, _Args&& ...) [with _Alloc = std::allocator<NavContriller>; _Args = {const char (&)[15]}; _Tp = NavContriller][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:862:14:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::allocate_shared(const _Alloc&, _Args&& ...) [with _Tp = NavContriller; _Alloc = std::allocator<NavContriller>; _Args = {const char (&)[15]}][m[K’
+[01m[K/usr/include/c++/11/bits/shared_ptr.h:878:39:[m[K   required from ‘[01m[Kstd::shared_ptr<_Tp> std::make_shared(_Args&& ...) [with _Tp = NavContriller; _Args = {const char (&)[15]}][m[K’
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:86:46:[m[K   required from here
+[01m[K/usr/include/c++/11/ext/new_allocator.h:162:11:[m[K [01;31m[Kerror: [m[Kno matching function for call to ‘[01m[KNavContriller::NavContriller(const char [15])[m[K’
+  162 |         { [01;31m[K::new((void *)__p) _Up(std::forward<_Args>(__args)...)[m[K; }
+      |           [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/src/nav_controller.cpp:1[m[K:
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:13:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KNavContriller::NavContriller()[m[K’ (deleted)
+   13 | class [01;36m[KNavContriller[m[K : public rclcpp::Node
+      |       [01;36m[K^~~~~~~~~~~~~[m[K
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:13:7:[m[K [01;36m[Knote: [m[K  candidate expects 0 arguments, 1 provided
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:13:7:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KNavContriller::NavContriller(const NavContriller&)[m[K’ (deleted)
+[01m[K/home/esheep/project/PiperChassis_ws/src/navigation_controller/include/navigation_controller/nav_controller.hpp:13:7:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kconst char [15][m[K’ to ‘[01m[Kconst NavContriller&[m[K’
+gmake[2]: *** [CMakeFiles/nav_controller.dir/build.make:76：CMakeFiles/nav_controller.dir/src/nav_controller.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:169：CMakeFiles/nav_controller.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
